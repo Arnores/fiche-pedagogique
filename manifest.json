@@ -1,8 +1,8 @@
 {
   "id": "/fiche-pedagogique/",
   "name": "Fiche Pédagogique en 1 clic",
-  "short_name": "Fiches CI-CM2",
-  "description": "Fiches pédagogiques, épreuves APC et corrigés du CI au CM2, en Word et en PDF.",
+  "short_name": "Fiches en 1 clic",
+  "description": "Fiches pédagogiques, épreuves APC et corrigés de la Maternelle au CM2, en Word et en PDF.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
